@@ -1,0 +1,46 @@
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.*.local
+
+# Build outputs
+dist/
+build/
+out/
+lib/
+coverage/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Next.js or Vite (if used)
+.next/
+.vite/
+.cache/
+.vscode/
+
+# Mac system files
+.DS_Store
+
+# Debugging
+*.swp
+
+# Optional: ignore IDE/editor settings
+.idea/
+.vscode/
+
+# Nodemon
+nodemon-debug.json
+
+# Optional: test coverage
+coverage/
